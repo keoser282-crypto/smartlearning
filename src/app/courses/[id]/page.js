@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
   ArrowLeft, BookOpen, CheckCircle2, Clock3, GraduationCap, ListChecks,
-  Play, Star, Users,
+  MessageCircle, Play, Star, Users,
 } from "lucide-react";
 import { courses, instructors } from "@/data/courses";
 
@@ -87,7 +87,7 @@ export default async function CourseDetailsPage({ params }) {
             <span className="eyebrow">YOUR NEXT STEP</span>
             <div className="details-price">${course.price}</div>
             <p className="muted">One-time sample course price</p>
-            <Link href="#curriculum" className="button button-primary full-button">Start Learning <ArrowLeft className="button-arrow-down" size={17} /></Link>
+            <Link href="/contact" className="button button-primary full-button">Ask about this course <MessageCircle size={17} /></Link>
             <p className="course-notice">This is a demo course. No purchase or enrollment is processed.</p>
             <hr />
             <p className="details-includes"><ListChecks size={18} /> {course.curriculum.length} curriculum chapters</p>
