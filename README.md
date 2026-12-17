@@ -21,9 +21,10 @@ Open http://localhost:3000
 - `/categories` Learning category directory
 - `/instructors` Searchable instructor directory
 - `/about` About SmartLearn, mission, vision and values
-- `/contact` Contact details and a frontend-only demo form
+- `/contact` Contact details and a Web3Forms contact form
 
 ## Notes
 Course and instructor sample data lives in `src/data/courses.js`. There is no database,
-authentication, enrollment, or payment processing. The contact form validates fields in
-the browser and shows a demo confirmation; it does not send or store messages.
+authentication, enrollment, or payment processing. The contact form submits to
+Web3Forms from the browser using the access key in `src/components/ContactForm.js`.
+Confirm that the key is active and that `keoser282@gmail.com` is its configured recipient.

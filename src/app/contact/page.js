@@ -17,7 +17,7 @@ export default function ContactPage() {
           <a className="contact-method" href="mailto:keoser282@gmail.com"><span><Mail size={20} /></span><span><small>Email us</small><strong>keoser282@gmail.com</strong></span></a>
           <a className="contact-method" href="tel:0716052026"><span><Phone size={20} /></span><span><small>Call us</small><strong>0716052026</strong></span></a>
           <div className="contact-method"><span><MapPin size={20} /></span><span><small>Find us</small><strong>UR Cafe Wat Bo, Cambodia</strong></span></div>
-          <div className="contact-note"><strong>A quick note</strong><p>This is a front-end demo. Messages are validated in your browser and are not sent or stored.</p></div>
+          <div className="contact-note"><strong>A quick note</strong><p>Your message is sent to our inbox through Web3Forms. We will reply to the email address you provide.</p></div>
         </div>
         <div className="contact-form-panel"><h2>Send us a message</h2><p>Fields marked required need to be completed.</p><ContactForm /></div>
       </div>
